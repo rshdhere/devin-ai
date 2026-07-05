@@ -10,10 +10,10 @@ import (
 
 	"github.com/rs/xid"
 
-	"github.com/rshdhere/devin/apps/firecracker-host/internal/cnihelper"
-	"github.com/rshdhere/devin/apps/firecracker-host/internal/config"
-	"github.com/rshdhere/devin/apps/firecracker-host/internal/snapshot"
-	"github.com/rshdhere/devin/apps/firecracker-host/internal/vm"
+	"github.com/rshdhere/devin/apps/firecracker/internal/cnihelper"
+	"github.com/rshdhere/devin/apps/firecracker/internal/config"
+	"github.com/rshdhere/devin/apps/firecracker/internal/snapshot"
+	"github.com/rshdhere/devin/apps/firecracker/internal/vm"
 )
 
 type VMRecord struct {

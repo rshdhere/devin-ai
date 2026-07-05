@@ -6,7 +6,7 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/rshdhere/devin/apps/firecracker-host/internal/cnihelper"
+	"github.com/rshdhere/devin/apps/firecracker/internal/cnihelper"
 )
 
 type output struct {

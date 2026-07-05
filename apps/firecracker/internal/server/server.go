@@ -7,7 +7,7 @@ import (
 	"strconv"
 	"time"
 
-	"github.com/rshdhere/devin/apps/firecracker-host/internal/pool"
+	"github.com/rshdhere/devin/apps/firecracker/internal/pool"
 )
 
 type Server struct {
